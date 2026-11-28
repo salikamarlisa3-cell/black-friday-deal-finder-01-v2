@@ -65,6 +65,7 @@ h1 { margin: 0; font-size: 34px; letter-spacing: 0.5px; }
 
 .ctl { display: flex; flex-direction: column; gap: 4px; font-size: 13px; }
 .ctl.grow { flex: 1 1 220px; }
+.ctl-min { min-width: 185px; }
 .ctl.check { flex-direction: row; align-items: center; gap: 6px;
   padding-bottom: 8px; font-size: 14px; }
 
