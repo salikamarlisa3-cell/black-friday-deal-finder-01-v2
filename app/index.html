@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealLedger — Black Friday 2026 deals, checked by hand</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="logo">DL</div>
+  <div>
+    <h1>DealLedger</h1>
+    <p class="tagline">Black Friday 2026, checked by hand — every price
+      read at the store, every discount computed, every inflated list
+      price called out.</p>
+    <p id="summary" class="summary"></p>
+    <p class="checked-line">Prices checked Fri Nov 27 – Sat Nov 28, 2026
+      · Amazon, Best Buy, Walmart, Target, Google Store, PlayStation
+      Store, Peacock</p>
+  </div>
+</header>
+
+<section class="controls" aria-label="Deal finder controls">
+  <label class="ctl grow">Search
+    <input id="q" type="search" placeholder="Try: Sony, OLED, mixer…">
+  </label>
+  <label class="ctl">Category
+    <select id="cat"></select>
+  </label>
+  <label class="ctl">Store
+    <select id="store"></select>
+  </label>
+  <label class="ctl">At least <span id="min-label">0%</span> off
+    <input id="min" type="range" min="0" max="70" step="10" value="0">
+  </label>
+  <label class="ctl check">
+    <input id="lows" type="checkbox"> New lows only
+  </label>
+  <label class="ctl">Sort by
+    <select id="sort">
+      <option value="verdict">Best verdict first</option>
+      <option value="pct">Biggest % off</option>
+      <option value="saved">Biggest $ saved</option>
+      <option value="low">Price: low to high</option>
+      <option value="high">Price: high to low</option>
+    </select>
+  </label>
+</section>
+
+<p id="count" class="count"></p>
+<main id="grid" class="grid"></main>
+
+<footer class="method">
+  <h2>How this ledger is kept</h2>
+  <p>Each entry was checked against the store's own Black Friday 2026
+    offer as reported by the deal press on the day named on its card.
+    The discount and the saving are computed from the two prices shown
+    — they are never typed in — so a card cannot disagree with itself.
+    A verdict says what the evidence supports: <strong>New low</strong>
+    means the lowest price tracked for that product;
+    <strong>Strong deal</strong> a cut well beyond the usual sale;
+    <strong>Good price</strong> a fair, ordinary discount;
+    <strong>Routine sale</strong> the same cut seen at every event; and
+    <strong>List-price trap</strong> marks a big percentage built on a
+    list price the store itself raised. Where two stores sell the same
+    product, both are listed, cheaper first. Prices move and stock
+    sells out — the store page is the final word.</p>
+</footer>
+<script type="module" src="main.js"></script>
+</body>
+</html>
